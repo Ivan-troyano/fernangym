@@ -369,7 +369,7 @@ public class fernangym_alejandro_ivan {
         // fin envio por correo
 
         // modo prueba (muestra el codigo en pantalla)
-         System.out.println("[MODO PRUEBA] Tu codigo OTP es: " + codigoOtp);
+        System.out.println("[MODO PRUEBA] Tu codigo OTP es: " + codigoOtp);
         // fin modo prueba
 
         String codigoEscrito = pedirTexto("Escribe el codigo OTP de 4 digitos: ");
