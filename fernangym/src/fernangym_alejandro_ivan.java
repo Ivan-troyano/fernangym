@@ -141,7 +141,7 @@ public class fernangym_alejandro_ivan {
     public void iniciar() {
         int opcion;
         do {
-            System.out.println("\n=== FERNANGYM ===");
+            System.out.println("=== FERNANGYM ===");
             System.out.println("1. Iniciar sesion");
             System.out.println("2. Salir");
             opcion = pedirEntero("Elige una opcion: ", 1, 2);
